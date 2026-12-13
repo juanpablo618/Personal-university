@@ -3,7 +3,7 @@
 
 ## 01-psicologia-y-comportamiento-humano
 
-- [ ] [Conciencia y procesos automáticos](01-psicologia-y-comportamiento-humano/conciencia-y-procesos-automaticos/README.md)
+- [x] [Conciencia y procesos automáticos](01-psicologia-y-comportamiento-humano/conciencia-y-procesos-automaticos/README.md)
 - [ ] [Neuroplasticidad](01-psicologia-y-comportamiento-humano/neuroplasticidad/README.md)
 - [ ] [Procesamiento de la información](01-psicologia-y-comportamiento-humano/procesamiento-de-la-informacion/README.md)
 - [ ] [Emoción y razonamiento](01-psicologia-y-comportamiento-humano/emocion-y-razonamiento/README.md)
