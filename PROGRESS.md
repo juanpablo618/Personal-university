@@ -1,8 +1,8 @@
 # Progreso
 
-Clases entregadas: 2/158
+Clases entregadas: 3/158
 
-Temas aprendidos y confirmados: 2/158
+Temas aprendidos y confirmados: 3/158
 
 ## Registro
 
@@ -10,3 +10,4 @@ Temas aprendidos y confirmados: 2/158
 |---|---|---|
 | 2026-12-13 | Conciencia y procesos automáticos | Aprobada — 5/5 (100%), comprensión inicial; repaso pendiente |
 | 2026-12-13 | Neuroplasticidad | Aprobada — 5/5 (100%), comprensión inicial; repaso pendiente |
+| 2026-12-13 | Procesamiento de la información | Aprobada — 7/7 (100%); nuevos 5/5, repaso 2/2; retención a largo plazo pendiente |
