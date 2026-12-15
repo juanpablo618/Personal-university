@@ -1,6 +1,6 @@
 # Clase 04 — Emoción y razonamiento
 
-Fecha: 2026-12-14. Estado: clase entregada; evaluación pendiente. Duración sugerida: 25–35 minutos.
+Fecha: 2026-12-14. Estado: clase completada; evaluación aprobada (5/5). Duración sugerida: 25–35 minutos.
 
 ## Repaso de la clase 03
 
@@ -55,7 +55,7 @@ Durante un día registrá tres decisiones: situación, emoción (0–10), hechos
 4. ¿Qué es reevaluación cognitiva? A) Negar lo que sentís B) Revisar la interpretación con otras perspectivas y evidencia C) Eliminar toda emoción.
 5. Ante una alerta de producción, ¿qué estrategia es más adecuada? A) Ignorar la urgencia B) Revertir siempre sin verificar C) Usar la urgencia como señal y contrastar datos siguiendo el protocolo.
 
-Clave: 1B, 2A, 3C, 4B, 5C. Evaluación pendiente de confirmación del estudiante.
+Clave: 1B, 2A, 3C, 4B, 5C. Evaluación aprobada por el estudiante el 2026-12-14: 5/5 (100%).
 
 ## Fuentes verificadas
 
@@ -64,3 +64,10 @@ Clave: 1B, 2A, 3C, 4B, 5C. Evaluación pendiente de confirmación del estudiante
 
 ## Notas personales
 
+
+## Registro de evaluación — 2026-12-14
+
+- Resultado: 5/5 (100%).
+- Respuestas: 1. Interactúan constantemente; 2. Emoción incidental; 3. La certeza subjetiva no es evidencia; 4. Reconsiderar una interpretación usando otras perspectivas y evidencia; 5. Utilizar la urgencia como señal y evaluar evidencia siguiendo el protocolo.
+- Análisis: comprensión conceptual y aplicación a un escenario profesional correctas. La evaluación no mide todavía retención a largo plazo ni transferencia espontánea.
+- Refuerzo sugerido: registrar una decisión real distinguiendo emoción, hechos, interpretación y alternativas; recuperar los conceptos sin consultar apuntes dentro de una semana.
