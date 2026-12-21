@@ -1,6 +1,6 @@
 # Progreso
 
-Clases entregadas: 14/158
+Clases entregadas: 15/158
 
 Temas aprendidos y confirmados: 12/158
 
@@ -22,8 +22,11 @@ Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras d
 | 2026-12-16 | PIB y crecimiento económico | Comprensión inicial confirmada — práctica 2/2: el crecimiento real no implica igual mejora individual; inflación con salarios nominales constantes reduce poder adquisitivo. |
 | 2026-12-16 | Recesiones y ciclos económicos | Comprensión parcial; confundió contracción con valle, no identificó valle sin ayuda y reconoció el movimiento ascendente tras ejemplo guiado. Se trabajó analogía de montaña rusa y hostería: expansión/subir, auge/cima, contracción/bajar, valle/fondo. Requiere repaso y recuperación activa de los cuatro nombres. |
 
+| 2026-12-21 | Conformidad y pensamiento de grupo | Clase entregada; evaluación pendiente |
+
 ## Próxima sesión
 
 - Repasar estructuras de mercado y ciclos económicos con casos cotidianos y preguntas sin pistas; repasar también tasas de interés y costo de oportunidad.
-- Siguiente tema nuevo según el programa: Desigualdad de ingresos (Economía, tema 09).
+- Siguiente tema nuevo en orden global: Prueba social y presión de grupo (Psicología, tema 08).
+- Si se continúa el bloque de Economía: Desigualdad de ingresos (tema 09).
 - La introducción oral al socialismo fue complementaria, sin evaluación ni cómputo adicional de avance.
