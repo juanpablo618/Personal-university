@@ -24,9 +24,20 @@ Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras d
 
 | 2026-12-21 | Conformidad y pensamiento de grupo | Clase entregada; evaluación pendiente |
 
+| 2026-12-22 | Sesgos cognitivos — efecto anclaje (microlección complementaria) | Comprensión inicial: identificó correctamente el ancla como «el precio alto» (1/1 pregunta de identificación). Aportó el ejemplo cotidiano de promociones que anuncian 60% y luego no aplican ese descuento a lo esperado. El porcentaje anunciado puede funcionar como referencia de ahorro; una discrepancia publicitaria por sí sola no demuestra anclaje. Sin evaluación completa ni comprobación de retención. |
+
 ## Próxima sesión
 
 - Repasar estructuras de mercado y ciclos económicos con casos cotidianos y preguntas sin pistas; repasar también tasas de interés y costo de oportunidad.
 - Siguiente tema nuevo en orden global: Prueba social y presión de grupo (Psicología, tema 08).
 - Si se continúa el bloque de Economía: Desigualdad de ingresos (tema 09).
 - La introducción oral al socialismo fue complementaria, sin evaluación ni cómputo adicional de avance.
+
+### Sesión oral del 22/12/2026 — Anclaje
+
+- Concepto trabajado: una referencia inicial puede influir demasiado en comparaciones y juicios posteriores; un precio inicial alto puede hacer que un segundo precio parezca barato sin que sea una buena compra.
+- Respuesta textual de Juan a qué era el ancla: «El precio alto».
+- Ejemplo propio: «cuando te tiran promociones al 60% y después entrás y no es 60».
+- Análisis: reconoce la referencia inicial y conecta el concepto con una experiencia cotidiana. Pendiente distinguir el sesgo de una promoción engañosa y resolver un caso nuevo sin pistas; no se asigna una nota global ni se cuenta como un nuevo tema del programa.
+- Próximo repaso sugerido: comparar precios finales y alternativas independientes del descuento anunciado.
+- Preferencia de esta sesión: pidió otro tema en lugar de Economía. Solicitó registrar lo aprendido y continuar con otro tema después.
