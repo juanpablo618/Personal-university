@@ -1,8 +1,8 @@
 # Progreso
 
-Clases entregadas: 15/158
+Clases entregadas: 18/158
 
-Temas aprendidos y confirmados: 12/158
+Temas aprendidos y confirmados: 15/158 (comprensión inicial; incluye práctica guiada, no dominio ni retención comprobados)
 
 Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras de mercado; recesiones y ciclos económicos).
 
@@ -26,10 +26,16 @@ Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras d
 
 | 2026-12-22 | Sesgos cognitivos — efecto anclaje (microlección complementaria) | Comprensión inicial: identificó correctamente el ancla como «el precio alto» (1/1 pregunta de identificación). Aportó el ejemplo cotidiano de promociones que anuncian 60% y luego no aplican ese descuento a lo esperado. El porcentaje anunciado puede funcionar como referencia de ahorro; una discrepancia publicitaria por sí sola no demuestra anclaje. Sin evaluación completa ni comprobación de retención. |
 
+| 2026-12-24 | Prueba social y presión de grupo | Comprensión inicial tras corrección: 3/4 clasificaciones correctas en el primer intento; las tres posteriores a la corrección fueron correctas. Sin nota global ni prueba de retención. |
+| 2026-12-24 | Identidad social | Comprensión inicial con apoyo. Reconoce el sesgo y propone evidencia relevante; requiere practicar cómo reconocer méritos ajenos con palabras propias. Sin evaluación numérica global ni comprobación de retención. |
+| 2026-12-24 | Efecto espectador | Práctica completada: 3/3 respuestas pertinentes en esta sesión. Comprensión inicial confirmada; aplicación posterior y retención pendientes. |
+
 ## Próxima sesión
 
 - Repasar estructuras de mercado y ciclos económicos con casos cotidianos y preguntas sin pistas; repasar también tasas de interés y costo de oportunidad.
-- Siguiente tema nuevo en orden global: Prueba social y presión de grupo (Psicología, tema 08).
+- Siguiente tema nuevo en orden global: Atribución y apego (Psicología, tema 11).
+- Repasar prueba social frente a presión de grupo con casos sin pistas; practicar reconocimiento de méritos ajenos en identidad social y comprobar retención del efecto espectador.
+- Conformidad y pensamiento de grupo sigue con evaluación pendiente.
 - Si se continúa el bloque de Economía: Desigualdad de ingresos (tema 09).
 - La introducción oral al socialismo fue complementaria, sin evaluación ni cómputo adicional de avance.
 
