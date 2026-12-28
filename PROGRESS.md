@@ -1,6 +1,6 @@
 # Progreso
 
-Clases entregadas: 18/158
+Clases entregadas: 19/158
 
 Temas aprendidos y confirmados: 15/158 (comprensión inicial; incluye práctica guiada, no dominio ni retención comprobados)
 
@@ -30,10 +30,12 @@ Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras d
 | 2026-12-24 | Identidad social | Comprensión inicial con apoyo. Reconoce el sesgo y propone evidencia relevante; requiere practicar cómo reconocer méritos ajenos con palabras propias. Sin evaluación numérica global ni comprobación de retención. |
 | 2026-12-24 | Efecto espectador | Práctica completada: 3/3 respuestas pertinentes en esta sesión. Comprensión inicial confirmada; aplicación posterior y retención pendientes. |
 
+| 2026-12-28 | Atribución y apego | Clase entregada; evaluación pendiente |
+
 ## Próxima sesión
 
 - Repasar estructuras de mercado y ciclos económicos con casos cotidianos y preguntas sin pistas; repasar también tasas de interés y costo de oportunidad.
-- Siguiente tema nuevo en orden global: Atribución y apego (Psicología, tema 11).
+- Siguiente tema nuevo en orden global: Condicionamiento social (Psicología, tema 12).
 - Repasar prueba social frente a presión de grupo con casos sin pistas; practicar reconocimiento de méritos ajenos en identidad social y comprobar retención del efecto espectador.
 - Conformidad y pensamiento de grupo sigue con evaluación pendiente.
 - Si se continúa el bloque de Economía: Desigualdad de ingresos (tema 09).
