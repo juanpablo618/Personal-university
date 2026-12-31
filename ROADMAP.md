@@ -53,7 +53,7 @@
 
 ## 03-historia-y-civilizaciones
 
-- [ ] [Mesopotamia](03-historia-y-civilizaciones/mesopotamia/README.md)
+- [x] [Mesopotamia](03-historia-y-civilizaciones/mesopotamia/README.md)
 - [ ] [Imperio bizantino](03-historia-y-civilizaciones/imperio-bizantino/README.md)
 - [ ] [Imperio otomano](03-historia-y-civilizaciones/imperio-otomano/README.md)
 - [ ] [Imperio mongol](03-historia-y-civilizaciones/imperio-mongol/README.md)

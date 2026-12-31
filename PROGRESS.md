@@ -1,8 +1,8 @@
 # Progreso
 
-Clases entregadas: 19/158
+Clases entregadas: 20/158
 
-Temas aprendidos y confirmados: 15/158 (comprensión inicial; incluye práctica guiada, no dominio ni retención comprobados)
+Temas aprendidos y confirmados: 16/158 (comprensión inicial; incluye práctica guiada, no dominio ni retención comprobados)
 
 Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras de mercado; recesiones y ciclos económicos).
 
@@ -32,7 +32,11 @@ Temas impartidos con comprensión parcial y refuerzo pendiente: 2 (estructuras d
 
 | 2026-12-28 | Atribución y apego | Clase entregada; evaluación pendiente |
 
+| 2026-12-31 | Historia 01 — Mesopotamia y el nacimiento de las civilizaciones | Completada — 5/5 conceptos en práctica guiada; recursos y poder, escritura, leyes, impuestos y legitimidad. Se precisaron igualdad ante la ley y el ejemplo de un monarca. Comprensión inicial; retención pendiente. |
+
 ## Próxima sesión
+
+- Por preferencia del estudiante, al retomar Historia: Grecia y el nacimiento de la democracia (clase complementaria pendiente). Repasar poder y legitimidad sin pistas.
 
 - Repasar estructuras de mercado y ciclos económicos con casos cotidianos y preguntas sin pistas; repasar también tasas de interés y costo de oportunidad.
 - Siguiente tema nuevo en orden global: Condicionamiento social (Psicología, tema 12).
